@@ -1,0 +1,12 @@
+variable "region"              { type = string }
+variable "project_name"        { type = string }
+variable "root_domain"         { type = string }
+variable "subdomain"           { type = string }
+variable "admin_remote_ip"     { type = string }
+variable "docker_image"        { type = string }
+variable "instance_type"       { type = string }
+variable "container_name"      { type = string }
+variable "rstudio_user"        { type = string }
+variable "rstudio_secret_name" { type = string }
+variable "nginx_email"         { type = string }
+variable "common_tags"         { type = map(string) }
